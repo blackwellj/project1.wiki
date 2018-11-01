@@ -1,4 +1,4 @@
-The startup tab is used to setup system variables. 
+The startup flow is used to setup system variables. 
 
 The main bulk of the flow is activated on boot
 
